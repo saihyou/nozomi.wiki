@@ -11,7 +11,7 @@ Visual Studio 2015とgcc 4.8を主に使用してコンパイルしています�
 
 # nozomi実行ファイル
 ## 20160529
-第26回世界コンピュータ将棋選手権出場時の評価関数バイナリと適当に作った定跡ファイルを同梱しています。
+第26回世界コンピュータ将棋選手権出場時の評価関数バイナリと適当に作った定跡ファイルを同梱しています。  
 https://drive.google.com/file/d/0BwpG3LTyvwUDNDJoMERuQ1F2UkU/view?usp=sharing
 
 # 学習コード
